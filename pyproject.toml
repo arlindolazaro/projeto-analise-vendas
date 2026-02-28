@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "analise-vendas"
+version = "0.1.0"
+description = "Gerador e analisador de dados de vendas fictícias."
+authors = [
+    { name = "Arlindo Lazaro Cau Junior", email = "arlindolazaro202@gmail.com" }
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=3.0.1",
+    "numpy>=2.4.2",
+    "matplotlib>=3.10.8",
+    "seaborn>=0.13.2",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.black]
+line-length = 88
+
+[tool.flake8]
+max-line-length = 88
+exclude = ".git,__pycache__,build,dist,venv"
